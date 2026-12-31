@@ -1,0 +1,13 @@
+bin/
+obj/
+*.user
+.vs/
+
+node_modules/
+dist/
+*.tsbuildinfo
+
+.env
+.vscode/
+.idea/
+.DS_Store
